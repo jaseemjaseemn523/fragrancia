@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <style>
+          body{
+            margin: 0px 0px;
+            padding: 0%;
+             font-family: "Poppins", sans-serif;
+           
+          
+          
+        }
+       
+       
+
+       
+        .nav{
+            width: 1530px;
+            height: 100px;
+            background: rgb(242, 241, 244);
+            display: flex;
+            gap: 30px;
+           padding-top: 30px;
+           box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.267);
+            
+         
+        }
+        .nav-logo{
+           position: relative;
+           bottom: 20px;
+           left: 60px;
+            color: rgb(16, 65, 109);
+          
+         
+            
+        }
+        .navbar ul{
+            display: flex;
+            list-style: none;
+            gap: 30px;
+           margin-left:450px;
+           padding-right: 20px;
+           
+          
+        }
+        .navbar ul li:hover{
+            cursor: pointer;
+            font-weight: bold;
+             color: rgb(16, 65, 109);
+
+        }
+
+        .serch::placeholder{
+            padding: 10px 10px;
+        }
+      
+        .quantity-control span {
+            padding: 5px 10px;
+            border-left: 1px solid #ccc;
+            border-right: 1px solid #ccc;
+            display: flex;
+            align-items: center;
+        }
+        .original-price {
+            text-decoration: line-through;
+            color: #999;
+            margin-left: 10px;
+            font-size: 1rem;
+        }
+        .discount-badge {
+            color: #28a745; 
+            font-weight: bold;
+            margin-left: 10px;
+        }
+        .count span{
+            border: none;
+            cursor: pointer;
+        }
+        .count span:hover{
+            color: #999;
+        }
+   
+   .btn-custom {
+  
+      background-color: #07070722;
+      border: none;
+      
+      font-weight: 500;
+      padding: 8px 25px;
+      border-radius: 8px;
+      margin-right: 10px;
+      transition: 0.3s;
+      flex-wrap: wrap;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .btn-custom:hover{
+          background-color: #003049;
+      color: white;
+        
+    }
+    .btn-custom.activ {
+      background-color: #003049;
+      color: white;
+    }
+     .btn-custom.activ:hover{
+        background: #fff;
+        color: #003049;
+        border: 3px solid #003049;
+     }
+     .edit-link {
+      float: right;
+      font-size: 14px;
+      color:  #003049;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .edit-link:hover {
+      text-decoration: underline;
+    }
+       .address-card h6 {
+        font-size: 20px;
+      font-weight: 600;
+    }
+    .btnnow{
+           background-color: #003049;
+           color: white;
+           height: 50px;
+           transition: 0.7s;
+    } 
+    .btnnow:hover{
+       background: #fff;
+       color: #003049;
+       border: 3px solid #003049;
+    }
+
+
+    </style>
+</head>
+<body>
+    <div class="nav">
+            <div class="nav-logo">
+                 <h4 style="font-weight: bold;margin-top: 20px;  font-size: 30px;">Fragrsnzia</h4>
+            </div>
+            <div class="navbar">
+                <ul>
+                    <li>Home</li>
+                    <li>Products</li>
+                    <li>Gifting</li>
+                    <li>About</li>
+                </ul>
+            </div>
+      <i class="bi bi-search" style="position: absolute;padding-left: 67%;top: 39px;"></i>
+
+            <input class="serch" type="text" style="width: 300px;height: 40px; border-radius: 50px;border: none;" placeholder="       Search Here">
+            <div style="padding-left: 20px;display: flex;">
+               <div class="icons"  style="width: 30px; height: 30px ;border-radius: 50%; text-align: center;box-shadow: 0px 3px 3px rgba(0, 0, 0, 0.205);margin-right: 10px;"><i class="bi bi-cart fs-5 "></i></div>
+        <div class="icons" style="width: 30px; height: 30px ;border-radius: 50%; text-align: center;box-shadow: 0px 3px 3px rgba(0, 0, 0, 0.205); margin-right: 10px;"> <i class="bi bi-bell fs-5"></i> </div>
+        <div class="icons" style="width: 30px; height: 30px ;border-radius: 50%; text-align: center;box-shadow: 0px 3px 3px rgba(0, 0, 0, 0.205);"> <i class="bi bi-person fs-5"></i> </div>
+            </div>
+          </div>
+    
+   
+         <!-- nav close -->
+          <div  class="hero" style="display: flex;  flex-wrap: wrap;">
+        <div style="width: 50%; height: 300px;background: rgb(252, 252, 253);margin-top: 40px;  margin-left: 60px; border-radius: 8px; box-shadow: 0px 3px 5px rgba(0, 0, 0, 0.655);">
+            <div class="" style="display: flex;">
+                <div class="product-imgs" style="width: 30%;height: 230px;padding-top: 60px; padding-left: 30px;">
+                    <img style="width: 80%;height: 100%; position: relative;" src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTN6iyCRGEeMTR6bTbHoKtdiaf0Hak6vjGenwzADhbmT6V4FR3JR35QXOxPYkPsxjCppaIbo3nT2wnv-Bkswj3D7uEhft4mA9J6mXG94elTPxHBcqZVFUP_" alt="">
+                </div>
+             <!-- next text -->
+              <div style="padding-left: 0px; padding-top: 30px;">
+                <h4 class="fw-bold mb-1">Autograph eau de parfum 100ml for men</h4>
+                <p class="mb-2">
+                    <span class="fw-bold">Auograph 4.5 </span>
+                    <i class="fas fa-star text-success"></i> </p>
+                
+                <div class="quantity-control mb-3">
+                    <button class="count" style=" display: flex;  background-color: white; font-size: 20px;font-weight: bold; border-radius: 10px;border: 2 solid rgba(0, 0, 0, 0.863);"  ><span>+</span> <span>1</span> <span>-</span> </button>
+                   
+                </div>
+
+                <div class="d-flex align-items-baseline mb-2">
+                    <h3 class="fw-bold me-2">Rs 899</h3>
+                    <span class="original-price">Rs 2000</span>
+                    <span class="discount-badge">61% off</span>
+                </div>
+                
+                <div class="delivery-info">
+                    Delivered by August 29,   Free delivery   <i class="fas fa-truck-fast"></i>
+                </div>
+                <div class="return-policy mt-1 text-success">
+                    7 day return policy
+
+              </div>
+               <!-- next text-->
+            </div>
+
+        </div>
+        </div>
+      
+      
+        <!-- right text -->
+         <div class="a" style="  width: 40%; height: 270px;background: rgb(252, 252, 253);margin-top: 40px; margin-left: 40px; border-radius: 8px; box-shadow: 0px 3px 5px rgba(0, 0, 0, 0.655);padding: 30px 30px; overflow: hidden;">
+            <h4 class="card-title fw-bold mb-4">Price Details</h4>
+
+            <div class="row mb-">
+               <h6 class="col-8 text-dark fw-bold mb-3">Price (1 item) </h6>
+                <div class="col-4 text-end text-dark">
+                    <h5 class="fw-bold" style="position: absolute;right: 9%;">Rs 899</h5>
+                    <small class="text-decoration-line-through text-muted ms-1">Rs 2000</small>
+                </div>
+            </div>
+
+            <div class="row mb-">
+                <h6 class="col-8 text-dark fw-bold mb-3">Discount (61%)</h6>
+                <div class="col-4 text-end text-dark fw-bold"> Rs 1101</div>
+            </div>
+
+            <div class="row mb-2">
+                <h6 class="col-8 text-dark fw-bold">Delivery Charge</h6>
+                <div class="col-4 text-end text-success fw-bold">Free Delivery</div>
+            </div>
+
+            <hr class="my-3">
+
+            <div class="row pt-2">
+                <div class="col-8 text-dark fw-bold h6">Total Amount</div>
+                <div class="col-4 text-end text-dark fw-bold h5">Rs 899</div>
+         </div>
+       </div>
+          <!-- right text -->
+           <div class="" style="width: 50%; height: 200px;  margin-top: 10px; margin-left: 40px; padding-top: 40px; ">
+            <h4 class="fw-bold mb-4">Personal Details</h4>
+
+    <div class="d-flex mb-3">
+      <button class="btn btn-custom">Add address+</button>
+      <button class="btn btn-custom activ">Home</button>
+      <button class="btn btn-custom">Office</button>
+    </div>
+           
+         <div class="d-flex justify-content-between align-items-center mb-2">
+      <h5 class="fw-semibold mb-0">Address</h5>
+      <a href="#" class="edit-link">Edit</a>
+    </div>
+           </div>
+           <!-- next -->
+        </div>
+             <div class="a" style="  width: 50%; height: 200px;background: rgb(252, 252, 253);margin-top: 5px; margin-left: 40px;margin-bottom: 100px; border-radius: 8px; box-shadow: 0px 3px 5px rgba(0, 0, 0, 0.655);padding: 20px 30px; overflow: hidden;">
+              <div class="address-card">
+      <h6 class="mb-4">Rohan Jaison</h6>
+      <p class="mb-3">
+        Apartment No. 104, Emerald Heights Opposite Lulu Mall Edappally,<br>
+        Kochi, Kerala 682024
+      </p>
+      <p class="mb-0">+91 9876543210</p>
+    </div>
+  </div>
+             </div>
+                <div class="b" style=" position: absolute;right: 3%;top: 60%; width: 40%; height: 450px;background: rgb(252, 252, 253); border-radius: 8px; box-shadow: 0px 3px 5px rgba(0, 0, 0, 0.655); overflow: hidden;margin-left: auto;margin-top: 20px; line-height: 2.3; ">
+                       <div class="card border-0  p-3">
+                    <h5 class="fw-bold mb-4">Payment Methods</h5>
+                    
+                    <div class="form-check d-flex justify-content-between align-items-center mb-3">
+                        <div>
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1tiqNU5xLRN8gIM4QqnDUHYrnINgTlsXRXNvpqeEUnp-radA7MPfhKMsCkRyj4QuzOhA&usqp=CAU" alt="Google Pay" height="20" class="me-2">
+                            <label class="form-check-label" for="gpay">Google Pay</label>
+                        </div>
+                        <input class="form-check-input" type="radio" name="paymentMethod" id="gpay" checked>
+                    </div>
+                    
+                    <div class="form-check d-flex justify-content-between align-items-center mb-3">
+                        <div>
+                            <img src="data:image/png;base64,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" height="20" class="me-1" alt="">
+                            <label class="form-check-label" for="cod">Cash on delivery (cash/UPI)</label>
+                        </div>
+                        <input class="form-check-input" type="radio" name="paymentMethod" id="cod">
+                    </div>
+
+                    <div class="form-check d-flex justify-content-between align-items-center mb-3">
+                        <div>
+                            <i class="bi bi-phone me-2 text-muted fs-5"></i>
+                            <label class="form-check-label" for="paytm">Paytm/Phone Pay/Amazon Pay etc</label>
+                        </div>
+                        <input class="form-check-input" type="radio" name="paymentMethod" id="paytm">
+                    </div>
+
+                    <div class="form-check d-flex justify-content-between align-items-center mb-3">
+                        <div>
+                            <i class="bi bi-credit-card me-2 text-muted fs-5"></i>
+                            <label class="form-check-label" for="card">Credit/Debit card</label>
+                        </div>
+                        <input class="form-check-input" type="radio" name="paymentMethod" id="card">
+                    </div>
+
+                    <div class="form-check d-flex justify-content-between align-items-center mb-3">
+                        <div>
+                            <i class="bi bi-bank me-2 text-muted fs-5"></i>
+                            <label class="form-check-label" for="netbanking">Net Banking</label>
+                        </div>
+                        <input class="form-check-input" type="radio" name="paymentMethod" id="netbanking">
+                    </div>
+
+                    <button class="btnnow w-100 mt-3 py-2 fw-medium">Pay Now</button>
+                </div>
+            </div>
+        </div>
+             </div>
+</body>
+</html>

@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <style>
+      
+        
+        body{
+            margin: 0px 0px;
+            padding: 0%;
+            font-family: "Poppins", sans-serif;
+          
+        }
+       
+       
+        .nav{
+            width: 100%;
+            height: 100px;
+            background: rgb(242, 241, 244);
+            display: flex;
+            gap: 30px;
+           padding-top: 30px;
+           box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.264);
+            
+         
+        }
+        .nav-logo{
+           position: relative;
+           bottom: 20px;
+           left: 40px;
+            color: rgb(16, 65, 109);
+            font-weight: bold;
+         
+            
+        }
+        .navbar ul{
+            display: flex;
+            list-style: none;
+            gap: 30px;
+           margin-left:450px;
+           margin-right: 20px;
+          
+          
+        }
+        .navbar ul li:hover{
+          font-weight: bold;
+           color: rgb(16, 65, 109);
+           cursor: pointer;
+
+        }
+        .serch::placeholder{
+            padding: 10px 10px;
+
+        }
+        .sp-bar{
+            width: 100%;
+            height: 50px;
+            color: aliceblue;
+            background: rgb(33, 63, 87);
+            display: flex;
+            justify-content:center;
+            align-items: center;
+            font-weight: 200;
+            border: none;
+        }
+         .caro-imgs{
+            width: 100%;
+             height: 400px;
+            position: relative;
+             padding: 60px 60px;
+             color: aliceblue;
+           
+             
+            
+             
+         }
+         .caro-imgs::before{
+            
+            content: "";
+            position:absolute;
+            width: 100%;
+            height: 100%;
+            left: 0;
+            top: 0;
+           
+         }
+          .slide-lefts{
+            width: 100%;
+            height: 400px;
+            display: flex;
+            
+            
+         }
+        
+        
+         
+         .caro-rmg{
+            width: 300px;
+            height: 300px;
+            position: absolute;
+           overflow: hidden;
+           margin-left: 900px;
+            transform: rotate(20deg);
+           
+         } 
+         .caro-rmg1{
+            width: 350px;
+            height: 300px;
+            position: absolute;
+            overflow: hidden;
+            margin-left: 730px;
+            transform: rotate(-20deg);
+            z-index: 0;
+         }
+         .caro-imgs p{
+            left: 0px;
+            top: 0px;
+            margin-top: 10px;
+            margin-bottom: 10px;
+            
+         }
+         .caro-imgs h3{
+            font-size: 50px;
+         }
+         .caro-imgs button{
+            padding: 10px 30px;
+            border-radius: 8px;
+            border: none;
+         }
+         .fts{
+            font-weight: bold;
+         }
+         .product-row{
+          display: flex;
+          overflow-x: auto;
+          gap: 100px;
+          padding: 20px;
+          scrollbar-width: none;
+         
+         }
+         .product{
+          flex: 0 0 auto;
+          width:300px ;
+          height: 300px;
+          border-top-left-radius: 100px;
+          border-bottom-right-radius: 100px;
+          box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.868);
+          transition: all 0.5s ease;
+          text-align: center;
+          top:70px ;
+          
+         }
+         .product:hover{
+          border-top-right-radius: 100px;
+          border-bottom-left-radius: 100px;
+          border-top-left-radius: 0px;
+          border-bottom-right-radius: 0px;
+          transform: scale(1.05);
+         }
+         .product-name{
+         padding-top: 20px;
+         padding-bottom: 0px;
+         line-height: 1.1;
+         font-weight: bold;
+         font-size: 17px;
+        
+         }
+         .cart{
+          width: 300px;
+          height: 40px;
+          font-weight: bold;
+          color: rgb(253, 253, 253);
+          background: rgb(16, 65, 109);
+          border: none;
+          border-radius: 5px;
+          transition: 0.5s;
+         }
+         
+         .cart{
+          font-size: 18px;
+          width: 340px;
+          height: 40px;
+          font-weight: bold;
+          color: rgb(253, 253, 253);
+          background: rgb(16, 65, 109);
+          border: none;
+          border-radius: 5px;
+         transition: 0.7s;
+         }
+         .cart:hover{
+            
+             cursor: pointer;
+              background: white;
+            border: 3px solid  rgb(16, 65, 109);
+            color: rgb(16, 65, 109);
+          
+         }
+         .product-price{
+          font-weight: bold;
+         }
+         .fixed-price{
+          color: black;
+          position: absolute;
+          top: 1707px;
+          left: 150px;
+        
+     width: 0px;
+         }
+         .product-imgs{
+          margin-top: 30px;
+          width: 200px;
+          height: 200px;
+        
+         }
+         .orginal-price{
+     
+     text-decoration: line-through;
+
+         }
+        
+         .add{
+        
+         height: 500px;
+         width: 350px;
+         transition: 1s;
+         border-radius: 10px;
+         overflow: hidden;
+         position: relative;
+         
+         }
+         .add:hover{
+        width: 450px;
+        transform: translateY(-5px);
+        border-radius: 0px;
+
+         }
+         .add .add-h1{
+          position:absolute;
+          transition: none;
+          /* top: 4px; right: 15px; */
+       
+           
+         }
+         .names{
+        display: flex;
+          justify-content: center;
+          gap: 10px;
+
+         }
+         .round{
+          box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.801);
+          width: 200px;
+          height: 200px;
+          border-radius: 50%;
+         
+         
+         }
+          .round-imgs{
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+          }
+       
+           .footer-bg {
+          background: rgba(68, 139, 160, 0.629);
+          color: #000;
+        }
+
+        .footer-logo {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-top: 30%;
+            color: #000;
+        }
+
+        .footer-bg h5 {
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: #000;
+        }
+
+        .footer-bg .list-unstyled li {
+            margin-bottom: 0.5rem;
+            color: #000;
+        }
+
+        .footer-bg a {
+           color: #000;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+        .footer-bg a:hover {
+          color: #000;
+            text-decoration: underline;
+        }
+
+        .footer-social-icons a {
+            font-size: 1.25rem;
+            margin-right: 1rem;
+        }
+        .footer-social-icons a:last-child {
+            margin-right: 0;
+        }
+
+        .footer-bottom {
+            border-top: 3px solid rgba(13, 12, 12, 0.925);
+        background: rgba(68, 139, 160, 0.629);
+          color: #000;
+        }
+        .footer-bottom a {
+           color: #000;
+            font-size: 0.9rem;
+        }
+        .footer-bottom p {
+            font-size: 0.9rem;
+            margin-top: 0px;
+            margin-left: 76%;
+          
+        }
+
+       
+    </style>
+</head>
+<body>
+
+  <div class="nav">
+            <div class="nav-logo">
+                 <h4 style="font-weight: bold;margin-top: 20px;  font-size: 30px;">Fragrsnzia</h4>
+            </div>
+            <div class="navbar">
+                <ul>
+                    <li>Home</li>
+                    <li>Products</li>
+                    <li>Gifting</li>
+                    <li>About</li>
+                </ul>
+            </div>
+      <i class="bi bi-search" style="position: absolute;padding-left: 67%;top: 39px;"></i>
+
+            <input class="serch" type="text" style="width: 300px;height: 40px; border-radius: 50px;border: none;" placeholder="       Search Here">
+            <div style="padding-left: 20px;display: flex;">
+               <div  style="width: 30px; height: 30px ;border-radius: 50%; text-align: center;box-shadow: 0px 3px 3px rgba(0, 0, 0, 0.205);margin-right: 10px;"><i class="bi bi-cart fs-5 "></i></div>
+        <div  style="width: 30px; height: 30px ;border-radius: 50%; text-align: center;box-shadow: 0px 3px 3px rgba(0, 0, 0, 0.205); margin-right: 10px;"> <i class="bi bi-bell fs-5"></i> </div>
+        <div  style="width: 30px; height: 30px ;border-radius: 50%; text-align: center;box-shadow: 0px 3px 3px rgba(0, 0, 0, 0.205);"> <i class="bi bi-person fs-5"></i> </div>
+            </div>
+          </div>
+    
+       
+          
+      
+          <div class="sp-bar" ><h4>ENJOY FESTIVE DISCOUNTS! FREE SHIPPING ABOVE 999 !</h4></div>
+          <div id="carouselExample" class="carousel slide " data-bs-ride="carousel">
+            <div class="carousel-inner" style="margin-left: 70px; margin-top: 30px; width: 90%; height: 400px;border-radius: 25px;box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.547);">
+             <div class="carousel-item active">
+              <div class="caro-imgs d-block" style=" background: url(https://png.pngtree.com/background/20210717/original/pngtree-beautiful-islamic-of-eid-mubarak-background-with-red-gradient-color-picture-image_1418633.jpg)no-repeat center center/cover; ">
+                <div class="slide-lefts">
+                <div>
+                <h3>Discover perfumes that <br>celebrate individuality </h3>
+                <p >Every moment with an unforgetable <br>essence</p>
+                <button class="shopnow" >Shope Now</button>
+                </div>
+        
+                <img class="caro-rmg " src="https://png.pngtree.com/png-clipart/20250105/original/pngtree-glass-transparent-red-perfume-bottle-isolated-on-white-background-png-image_18770196.png" alt="">
+                  <img class="caro-rmg1" src="https://png.pngtree.com/png-clipart/20250105/original/pngtree-glass-transparent-red-perfume-bottle-isolated-on-white-background-png-image_18770196.png" alt="">
+              </div>
+              </div>
+              </div>
+                <!-- nexr -->
+                  <div class="carousel-item">
+              <div class="caro-imgs d-block" style="background: url(https://static.vecteezy.com/system/resources/previews/007/351/185/non_2x/eid-al-fitr-background-with-yellow-green-elements-and-colors-free-vector.jpg)no-repeat center center/cover; ">
+                <div class="slide-lefts">
+                    <div>
+                <h3>Discover perfumes that <br>celebrate individuality </h3>
+                <p >Every moment with an unforgetable <br>essence</p>
+                <button class="shopnow">Shope Now</button>
+                </div>
+                <img class="caro-rmg" src="https://png.pngtree.com/png-vector/20241120/ourmid/pngtree-sleek-and-stylish-green-perfume-packaging-png-image_14433263.png" alt="">
+                  <img class="caro-rmg1" src="https://png.pngtree.com/png-clipart/20250120/original/pngtree-elegant-green-perfume-bottle-png-image_19340165.png" alt="">
+              </div>
+               </div>
+              </div>
+
+                  <!-- next -->
+                    <div class="carousel-item">
+              <div class="caro-imgs d-block" style="background: url(https://static.vecteezy.com/system/resources/previews/041/855/272/non_2x/islamic-background-mosque-silhouette-background-design-illustration-mosque-silhouette-ramadan-background-design-similar-for-greeting-cards-templates-banners-websites-or-backgrounds-vector.jpg)no-repeat center center/cover; ">
+                <div class="slide-lefts">
+                    <div>
+                <h3>Discover perfumes that <br>celebrate individuality </h3>
+                <p >Every moment with an unforgetable <br>essence</p>
+                <button class="shopnow">Shope Now</button>
+                </div>
+                <img class="caro-rmg" src="https://png.pngtree.com/png-clipart/20240527/original/pngtree-blue-perfume-bottle-transparent-background-png-image_15189178.png" alt="">
+                  <img class="caro-rmg1" src="https://png.pngtree.com/png-clipart/20240527/original/pngtree-blue-perfume-bottle-transparent-background-png-image_15189178.png" alt="">
+              </div>
+               </div>
+              </div>
+                   <!-- next -->
+            </div>
+           <button class="carousel-control-prev" data-bs-target="#carouselExample" data-bs-slide="prev" type="button"> <span class="carousel-control-prev-icon" aria-hidden="true"></span></button>
+           <button class="carousel-control-next" data-bs-target="#carouselExample" data-bs-slide="next" type="button"> <span class="carousel-control-next-icon" aria-hidden="true"></span></button>
+
+          </div>
+         
+          <div class="Products d-flex" style="margin-top: 40px; gap: 50px;justify-content: center;">
+            <div class=" col-md-3">
+                <div class="card p-5 shadow-sm" style=" height: 200px;border-radius: 20px;background: #f5f4f4;display: flex;border: none; overflow: hidden;">
+                    <div>
+                  <h4  style="font-weight: bold;">Unlock Exclusive <br> offers</h4>
+                  <p style="font-size: 17px;">Discover special deals <br>teilored just for you</p>
+                  </div>
+                              <img style="width:200px;height: 200px; position:absolute;left:210px;top: 20px;" src="https://png.pngtree.com/png-clipart/20250307/original/pngtree-elegant-glass-perfume-bottle-filled-with-golden-liquid-fragrance-png-image_20592668.png" alt="">
+                </div>
+                
+
+            </div>
+            <!-- next -->
+              <div class=" col-md-3.5">
+                <div class="perfume shadow-sm" style=" height: 200px;border-radius: 20px;background: #f5f4f4;;justify-content:center;text-align: center;padding: 20px 20px;overflow: hidden; box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.629);">
+                 <h4 style="font-weight: bold;">Gift a Scentes to your love one</h4>
+                 <p >Make your love more beutiful</p>
+                 <img style=" position: relative; width: 400px;height: 200px; margin-top:0px;" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLkiXThm0AiwmDVYBwTXdnrF8csYDTxehstQ&s" alt="">
+                </div>
+            </div>
+            <!-- next -->
+              <div class=" col-md-3 ">
+                <div class="perfume shadow-sm" style=  " height: 200px;border-radius: 20px;background: #f5f4f4;;padding: 20px 20px;overflow: hidden;">
+                <h4 style="font-weight: bold;">Luxuary Scents <br>Starting AT ₹4,000</h4>
+              
+                <div style="text-align-last: right;position:static;top:10px"><img style="width: 200px;height: 200px;transform: rotate(-20deg);" src="https://png.pngtree.com/png-clipart/20250218/original/pngtree-sophisticated-crystal-perfume-bottle-with-an-intricate-silver-cap-designed-for-png-image_20459155.png" alt=""></div>
+        
+                </div>
+            </div>
+          </div>
+          <div class="col-md-10 d-flex shadow-sm" style="gap: 130px;justify-content: center;padding: 20px 30px; margin: 100px 120px;border-radius: 20px; background: #f5f4f4;">
+             <i class="bi bi-truck service-icon" style="position: absolute; font-size: 50px;left: 150px;"></i>
+            <div>
+             
+              
+                <h4 class="fts">Fast & Reliablle Delivevry</h4>
+                <p>Get your orders delivered on <br>time, every time</p>
+            </div>
+             <i class="bi bi-shield-check service-icon" style="position: absolute; font-size: 50px;left: 38%;"></i>
+            <div>
+                <h4 class="fts">Sequar Payments</h4>
+                <p>Shope with confidence using our <br> encripted payment gateways</p>
+            </div>
+            <i class="bi bi-phone-flip" style="position: absolute; font-size: 50px;left: 62%;"></i>
+            <div>
+                <h4 class="fts">24/7 Custumer Support </h4>
+                <p>Where here to assist you anytime <br>anywhere.</p>
+            </div>
+
+          </div>
+       
+         <section class="Products">
+            <div ><h3 style="font-weight: bold;margin-left: 110px;font-size: 30px;">Featured Collections</h3></div>
+           <div class="container mt-4">
+            <div class="product-row">
+              <div>
+              <div class="product">
+                <img class="product-imgs" src="data:image/jpeg;base64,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" alt="">
+              </div>
+             <p class="product-name">Autograph Eau De Parfume 100ml <br> For Men</p>
+             <div class="d-flex gap-3">
+             <h5 class="product-price">Rs 650 </h5><p class="orginal-price">Rs 1400</p> <hr class="fixed-price">
+             </div>
+              <button class="cart">Add to Cart</button>
+              </div>
+              <!-- next -->
+               <div>
+               <div class="product">
+                  <img class="product-imgs" src="https://rukminim2.flixcart.com/image/612/612/xif0q/perfume/c/f/o/-original-imahg3rwgzzsdw23.jpeg?q=70" alt="">
+               </div>
+               <p class="product-name">Kyros Eau De Parfum 100ml <br>For Men</p>
+               <div class="d-flex gap-3">
+                <h5 class="product-price">RS 899</h5><p class="orginal-price">RS 2000</p><hr class="fixed-price">
+               </div>
+               <button class="cart">Add to Cart</button>
+               </div>
+               <!-- next -->
+                  <div>
+               <div class="product">
+                 <img class="product-imgs" src="https://rukminim2.flixcart.com/image/612/612/xif0q/perfume/c/d/b/50-edge-perfume-for-men-eau-de-parfum-wild-stone-men-original-imahepnzax6sng5c.jpeg?q=70" alt="">
+               </div>
+               <p class="product-name">Autograph Eau De Parfum 100ml <br>For Men</p>
+               <div class="d-flex gap-3">
+                <h5 class="product-price">RS 999</h5><p class="orginal-price">RS 2241</p><hr class="fixed-price">
+               </div>
+               <button class="cart">Add to Cart</button>
+               </div>
+               <!-- next -->
+                  <div>
+               <div class="product">
+                 <img class="product-imgs" src="https://rukminim2.flixcart.com/image/612/612/k7p37gw0/perfume/d/m/h/120-original-120ml-eau-de-cologne-royal-mirage-men-women-original-imafpvrredrfvwhz.jpeg?q=70" alt="">
+               </div>
+               <p class="product-name">Autograph Eau De Parfume 100ml <br> For Men</p>
+               <div class="d-flex gap-3">
+                <h5 class="product-price">RS 699</h5><p class="orginal-price">RS 1599</p><hr class="fixed-price">
+               </div>
+               <button class="cart">Add to Cart</button>
+               </div>
+               <!-- next -->  <div>
+               <div class="product">
+                    <img class="product-imgs" src="https://rukminim2.flixcart.com/image/612/612/xif0q/perfume/h/u/b/-original-imah5pfwfm4sbnuu.jpeg?q=70" alt="">
+               </div>
+               <p class="product-name">Kyros Eau De Parfum 100ml <br>For Men</p>
+               <div class="d-flex gap-3">
+                <h5 class="product-price">RS 599</h5><p class="orginal-price">RS 1999</p><hr class="fixed-price">
+               </div>
+               <button class="cart">Add to Cart</button>
+               </div>
+               <!-- next -->  <div>
+               <div class="product">
+                 <img class="product-imgs" src="https://rukminim2.flixcart.com/image/612/612/xif0q/perfume/j/h/d/270-hamilton-gift-set-70-ml-200-ml-perfume-denver-men-original-imahfz84ghpknmsw.jpeg?q=70" alt="">
+               </div>
+               <p class="product-name">Autograph Eau De Parfum 100ml <br>For Men</p>
+               <div class="d-flex gap-3">
+                <h5 class="product-price">RS 399</h5><p class="orginal-price">RS 1299</p><hr class="fixed-price">
+               </div>
+               <button class="cart">Add to Cart</button>
+               </div>
+               <!-- next -->
+               
+            </div>
+           </div>
+           <!-- second row -->
+           
+          <div class="container">
+            <h3 style="width: 100%; height: 300px;text-align: center;justify-content: center; line-height: 2;margin: 60px;font-size: 40px;">It's an art.A craft.A scince.At Fragranzia, We're in <br> the business of creating memories that last forever <br> trought our fragrances."</h3>
+          </div>
+          <div class="names">
+            <div class="a">
+             <div class="add" style="background: url(https://olgaperfume.com/cdn/shop/files/Nashwa_Graphic_v2.jpg?v=1704455878&width=1946)no-repeat center center/cover;">
+                   <h1 class="add-h1" style="color: rgb(245, 245, 246);transform: rotate(-90deg);position: absolute;top: 360px; right: 220px;font-size: 35px;font-weight: bold; ">New <br> Arrivals</h1>
+             </div>
+            </div>
+            <!-- next
+             -->
+               <div class="a">
+             <div class="add" style="background: url(https://static.wixstatic.com/media/1738b0_7eacd6f76df04133b9a1b9d4d7ad7165~mv2.jpg/v1/fill/w_1000,h_1000,al_c/1738b0_7eacd6f76df04133b9a1b9d4d7ad7165~mv2.jpg)no-repeat center center/cover;">
+               <h1 style="color: rgb(245, 245, 246);transform: rotate(-90deg);top: 360px; right: 220px;font-size: 35px;font-weight: bold;font-size: 35px;font-weight: bold;position: absolute;">Limited <br> Edition</h1>
+             </div>
+            </div>
+            <!-- next
+             -->
+               <div class="a">
+                
+             <div class="add" style="background: url(https://mycosiq.com/cdn/shop/files/emilys-enchante-edp-perfume-100ml-747202.jpg?v=1733500525&width=1946) no-repeat center center/cover;">
+                <h1 style="color: rgb(245, 245, 246);transform: rotate(-90deg);top: 360px; right: 220px;font-size: 35px;font-weight: bold;position: absolute;">Best <br> Sellers</h1>
+             </div>
+           
+            <!-- next
+             -->
+         
+        </div>
+        </div>
+        <div class="catagary" style="width: 100%; height: 600px;">
+          <h3 class="" style="padding: 100px 60px;font-weight: bold;font-size: 30px;">Explore Categories</h3>
+          <div class="d-flex" style="padding-left: 100px;gap: 40px;">
+            <div class="col-md-2">
+              <div class="round">
+                <img class="round-imgs" src="https://png.pngtree.com/png-vector/20250808/ourmid/pngtree-elegant-pink-perfume-bottle-png-image_16776085.webp" alt="">
+              </div>
+            </div>
+                    <!-- next -->
+           
+            <div class="col-md-2">
+              <div class="round">
+                <img  class="round-imgs" src="https://static.vecteezy.com/system/resources/previews/055/997/300/non_2x/simple-yet-luxurious-perfume-bottle-isolated-on-white-background-with-shadow-the-unbranded-reflective-design-highlights-elegance-and-class-perfect-for-high-end-fragrance-promotions-photo.jpg" alt="">
+              </div>
+         
+          </div>
+          <!-- next -->
+              
+            <div class="col-md-2">
+              <div class="round">
+                <img  class="round-imgs" src="data:image/jpeg;base64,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" alt="">
+              
+            </div>
+          </div>
+          <!-- next -->
+            
+            <div class="col-md-2">
+              <div class="round">
+                <img class="round-imgs" src="https://png.pngtree.com/png-vector/20240427/ourmid/pngtree-an-attractive-pink-glass-perfume-bottle-in-the-style-isolated-on-png-image_12337352.png" alt="">
+             
+            </div>
+          </div>
+          <!-- next -->
+             
+            <div class="col-md-2">
+              <div class="round">
+                <img class="round-imgs" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzMOTsUw4Uf804VPWtm0j3eUj10QxMwTJR_7GaedFImwRWBlNGkAJ9LzQgpyRTD85Dnn4&usqp=CAU" alt="">
+              </div>
+            </div>
+          </div>
+          <!-- next -->
+          </div>
+          <!-- end -->
+                 <section class="Products">
+            <div ><h3 style="font-weight: bold;margin-left: 110px;font-size: 40px;"></h3></div>
+           <div class="container mt-4">
+            <div class="product-row">
+              <div>
+              <div class="product">
+                <img class="product-imgs" src="https://rukminim2.flixcart.com/image/612/612/xif0q/perfume/3/w/1/-original-imah4n7y5gxmhebt.jpeg?q=70" alt="">
+              </div>
+             <p class="product-name">Autograph Eau De Parfume 100ml <br> For Men</p>
+             <div class="d-flex gap-3">
+             <h5 class="product-price">Rs 650 </h5><p class="orginal-price">Rs 1400</p> <hr class="fixed-price">
+             </div>
+              <button class="cart">Add to Cart</button>
+              </div>
+              <!-- next -->
+               <div>
+               <div class="product">
+                  <img class="product-imgs" src="https://rukminim2.flixcart.com/image/612/612/xif0q/shopsy-perfume/q/w/g/100-cairo-perfume-for-men-premium-fragrance-gift-eau-de-parfum-original-imahfvufz5k462em.jpeg?q=70" alt="">
+               </div>
+               <p class="product-name">Kyros Eau De Parfum 100ml <br>For Men</p>
+               <div class="d-flex gap-3">
+                <h5 class="product-price">RS 899</h5><p class="orginal-price">RS 2000</p><hr class="fixed-price">
+               </div>
+               <button class="cart">Add to Cart</button>
+               </div>
+               <!-- next -->
+                  <div>
+               <div class="product">
+                 <img class="product-imgs" src="https://rukminim2.flixcart.com/image/612/612/xif0q/perfume/s/7/x/100-aqua-moonstone-eau-de-parfum-unisex-fragrance-exquisite-indo-original-imah6xvj8hrqhfsj.jpeg?q=70" alt="">
+               </div>
+               <p class="product-name">Autograph Eau De Parfum 100ml <br>For Men</p>
+               <div class="d-flex gap-3">
+                <h5 class="product-price">RS 999</h5><p class="orginal-price">RS 2241</p><hr class="fixed-price">
+               </div>
+               <button class="cart">Add to Cart</button>
+               </div>
+               <!-- next -->
+                  <div>
+               <div class="product">
+                 <img class="product-imgs" src="https://rukminim2.flixcart.com/image/612/612/xif0q/perfume/6/n/a/-original-imah5wrqdktkwhxg.jpeg?q=70" alt="">
+               </div>
+               <p class="product-name">Autograph Eau De Parfume 100ml <br> For Men</p>
+               <div class="d-flex gap-3">
+                <h5 class="product-price">RS 699</h5><p class="orginal-price">RS 1599</p><hr class="fixed-price">
+               </div>
+               <button class="cart">Add to Cart</button>
+               </div>
+               <!-- next -->  <div>
+               <div class="product">
+                    <img class="product-imgs" src="https://rukminim2.flixcart.com/image/612/612/xif0q/perfume/9/u/x/-original-imagycz5cfaywwpk.jpeg?q=70" alt="">
+               </div>
+               <p class="product-name">Kyros Eau De Parfum 100ml <br>For Men</p>
+               <div class="d-flex gap-3">
+                <h5 class="product-price">RS 599</h5><p class="orginal-price">RS 1999</p><hr class="fixed-price">
+               </div>
+               <button class="cart">Add to Cart</button>
+               </div>
+               <!-- next -->  <div>
+               <div class="product">
+                 <img class="product-imgs" src="https://rukminim2.flixcart.com/image/612/612/xif0q/perfume/u/l/v/100-premium-long-lasting-perfume-eau-de-parfum-wild-stone-men-original-imahcshsfryra7wv.jpeg?q=70" alt="">
+               </div>
+               <p class="product-name">Autograph Eau De Parfum 100ml <br>For Men</p>
+               <div class="d-flex gap-3">
+                <h5 class="product-price">RS 399</h5><p class="orginal-price">RS 1299</p><hr class="fixed-price">
+               </div>
+               <button class="cart">Add to Cart</button>
+               </div>
+               <!-- next -->
+               
+            </div>
+          
+           </div>
+           <div class="shop col-md-10" style="height: 230px;background: rgb(156, 219, 244);margin: 80px 120px;border-radius: 10px;padding: 40px;display: flex;">
+             <div ><h3 style="font-weight: bold; font-size: 30px;">Elegance in Every Bottle</h3>
+              <p>Discover timeless fragrances crafted for every moment</p>
+              <button style="width: 130px;height: 40px;border: none;color: white;background:rgb(16, 65, 109);;border-radius: 8px;">Shop Now </button>
+            </div>
+            <img style="margin-left: 400px;width: 30%;height: 230px; position: absolute;right: 130px;top: 3832px;border-top-right-radius: 20px;border-bottom-right-radius: 20px;" src="https://thumbs.dreamstime.com/b/perfume-bottle-gift-box-christmas-decor-light-blue-background-closeup-392824831.jpg" alt="">
+           </div>
+        
+             <footer class="footer-bg text-white pt-5">
+        <div class="container">
+            <div class="row pb-4">
+                
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h2 class="footer-logo">Fragranzia</h2>
+                </div>
+
+                <div class="col-lg-2 col-md-6 mb-4" >
+                    <h5>Pages</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Products</a></li>
+                        <li><a href="#">Gifting</a></li>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Profile</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Privacy policy</a></li>
+                        <li><a href="#">Terms and <br> conditions</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Customer <br> service</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <i class="bi bi-envelope me-2"></i> ftrafragrature@gmail.com
+                        </li>
+                        <li class="mb-3">
+                            <i class="bi bi-telephone me-2"></i> +91 9876543210
+                        </li>
+                    </ul>
+                    
+                    <h5>Social Media</h5>
+                    <div class="footer-social-icons">
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" aria-label="Twitter X"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom py-3">
+            <div class="container">
+                <div class="mb-2">
+                    <a href="#" class="mx-2">Web Accessibility</a> |
+                    <a href="#" class="mx-2">Terms of Use</a> |
+                    <a href="#" class="mx-2">Privacy Statement</a> |
+                    <a href="#" class="mx-2">Contact Us</a>
+                </div>
+                         <p style="margin-left: 76%;position: absolute;top: 607%;right: 50px;">&copy; 2024 Fragranzia Company. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    
+        
+        
+        
+</body>
+</html>

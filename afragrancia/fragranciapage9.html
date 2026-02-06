@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <style>
+        
+          body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: #f9f9f9; 
+        }
+        
+        .nav{
+            width: 100%;
+            height: 100px;
+            background: rgb(242, 241, 244);
+            display: flex;
+            gap: 30px;
+           padding-top: 30px;
+           box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.267);
+            
+         
+        }
+        .nav-logo{
+           position: relative;
+           bottom: 20px;
+           left: 60px;
+            color: rgb(16, 65, 109);
+          
+         
+            
+        }
+        .navbar ul{
+            display: flex;
+            list-style: none;
+            gap: 30px;
+           margin-left:450px;
+           padding-right: 20px;
+           
+          
+        }
+        .navbar ul li:hover{
+            cursor: pointer;
+            font-weight: bold;
+             color: rgb(16, 65, 109);
+
+        }
+
+        .serch::placeholder{
+            padding: 10px 10px;
+        }
+       
+      
+        .right{
+           position: absolute;
+          right: 45px;
+          top: 120px;
+            height: 400px;
+            border-radius: 5px;
+          
+
+        }
+        .Buy{
+            height: 300px;
+            margin-left: 50px;
+           margin-bottom: 30px;
+           margin-top: 0px;
+           border-radius: 5px;
+          
+           
+           
+           
+
+        }
+         .hero-text{
+            padding-left: 50px;
+            padding-top: 10px;
+             font-size: 20px;
+            line-height: 3;
+             
+        }
+        .Product, .card-title {
+            display: inline-block;
+            vertical-align: top;
+        }
+        .Product{
+            height: 300px;
+            overflow: hidden;
+            text-align: center;
+        }
+        .Product img{
+            margin-top: 60px;
+            width: 160px;
+            height: 160px;
+        }
+        .card-title{
+            padding-top: 30px;
+        }
+        .bt-cound{
+            font-size: 20px;
+            font-weight: bold;
+            color: #002b40;
+            border: 3px solid #002b40;
+            border-radius: 5px;
+            padding-top: 5px;
+            padding-bottom: 5px;
+            margin-bottom: 20px;
+        }
+        .bt-cound span{
+            
+            padding: 20px 10px;
+        }
+        .bt1{
+            padding: 10px 90px;
+            margin-right: 10px;
+            border-radius: 5px;
+            font-weight: 500;
+            color: #B22222;
+            border: 3px solid #B22222;
+        }
+        .bt1:hover{
+            background: #B22222;
+            color: #fff;
+            cursor:pointer;
+            transition: 0.7s;
+            
+        }
+        .bt2{
+             padding: 10px 90px;
+              margin-right: 10px;
+               border-radius: 5px;
+                font-weight: 500;
+                color: #002b40;
+                border: 3px solid #002b40;
+
+        }
+        .bt2:hover{
+            background: #002b40;
+            color: #fff;
+            cursor: pointer;
+            border: none;
+            transition: 0.7s;
+           
+        }
+        .bt3{
+             padding: 10px 90px;
+              margin-right: 10px;
+               border-radius: 5px;
+                font-weight: 500;
+                background: #002b40;
+                color: #fff;
+                border: none;
+
+        }
+          .bt3:hover{
+            background: #fff;
+            color: #002b40;
+            cursor: pointer;
+            border: 3px solid #002b40;
+            transition: 0.7s;
+        }
+         
+    
+        
+           .footer-bg {
+          background: rgba(68, 139, 160, 0.629);
+          color: #000;
+        }
+
+        .footer-logo {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-top: 30%;
+            color: #000;
+        }
+
+        .footer-bg h5 {
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: #000;
+        }
+
+        .footer-bg .list-unstyled li {
+            margin-bottom: 0.5rem;
+            color: #000;
+        }
+
+        .footer-bg a {
+           color: #000;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+        .footer-bg a:hover {
+          color: #000;
+            text-decoration: underline;
+        }
+
+        .footer-social-icons a {
+            font-size: 1.25rem;
+            margin-right: 1rem;
+        }
+        .footer-social-icons a:last-child {
+            margin-right: 0;
+        }
+
+        .footer-bottom {
+            border-top: 3px solid rgba(13, 12, 12, 0.925);
+        background: rgba(68, 139, 160, 0.629);
+          color: #000;
+        }
+        .footer-bottom a {
+           color: #000;
+            font-size: 0.9rem;
+        }
+        .footer-bottom p {
+            font-size: 0.9rem;
+            margin-top: 0px;
+            margin-left: 76%;
+          
+        }
+
+    </style>
+</head>
+<body>
+      <div class="nav">
+            <div class="nav-logo">
+                 <h4 style="font-weight: bold;margin-top: 20px; font-size: 30px;">Fragrsnzia</h4>
+            </div>
+            <div class="navbar">
+                <ul>
+                    <li>Home</li>
+                    <li>Products</li>
+                    <li>Gifting</li>
+                    <li>About</li>
+                </ul>
+            </div>
+             <i class="bi bi-search" style="position: absolute;padding-left: 67%;top: 39px;"></i>
+            <input class=" serch" type="text" style="width: 300px;height: 40px; border-radius: 50px;border: none;"  placeholder="       Search Here">
+            <div class="nav-icon" style="padding-left: 50px;display: flex;">
+            
+                   <div class="icons"  style="width: 30px; height: 30px ;border-radius: 50%; text-align: center;box-shadow: 0px 3px 3px rgba(0, 0, 0, 0.205);margin-right: 10px;"><i class="bi bi-cart fs-5 "></i></div>
+        <div class="icons" style="width: 30px; height: 30px ;border-radius: 50%; text-align: center;box-shadow: 0px 3px 3px rgba(0, 0, 0, 0.205); margin-right: 10px;"> <i class="bi bi-bell fs-5"></i> </div>
+        <div class="icons" style="width: 30px; height: 30px ;border-radius: 50%; text-align: center;box-shadow: 0px 3px 3px rgba(0, 0, 0, 0.205);"> <i class="bi bi-person fs-5"></i> </div>
+            
+            </div>
+          </div>
+          
+
+         
+
+          <div class="containe">
+            <div class="hero-text">
+                 <h2 style="font-weight: bold; font-size: 30px;">Cart</h2>
+       <div style="display: flex;gap: 10px;" style=" line-height: 0%; margin-bottom: 0px;">
+        <p>Home></p>
+        <p>Cart</p>
+            </div>
+            </div>
+            <div class="right  col-md-3 ">
+                <div class=" shadow-sm d-flex p-4 ">
+              <div>
+                <h3>Check Out</h3>
+                <p>Price(3 item)</p>
+                <p>Discount</p>
+                <p>Delivery Charge</p>
+                <h3>Total Amount</h3>
+              </div>  
+              <div style="margin-left: 50px;margin-top: 45px;" >
+                <h3>Rs 3,097</h3>
+                <h4>Rs 4,404</h4>
+                <h4>Free</h4>
+                <h3>Rs 3,493</h3>
+              </div>
+               
+            </div>
+            <button class="bt3 col-md-11 mt-3 ms-3 p-3">Proceed to Buy</button>
+            <p style="margin-left: 80px; margin-top: 30px;">Safe and Sacure Payments .Easy <br> returns 100% Automatic products.</p>
+            </div>
+
+          </div>
+          <!-- next -->
+           <div class="Buy col-8 shadow-sm">
+            <div class="Product col-3" >
+            <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/perfume/8/h/s/100-blue-ocean-edp-perfume-fresh-aquatic-long-lasting-day-original-imahgmzfrunzvzse.jpeg?q=70" alt="">
+            </div>
+            <div class="card-title">
+                 <h3 style="line-height: 0%;margin-bottom: 10px;">Autograph eau de parfum 100ml for men</h3> <br>
+                 <button class="bt-cound"><span>-</span><span>1</span> <span>+</span></button>
+                 <div class="d-flex" style="gap: 10px; margin-bottom: 20px">
+                    <h3>Rs 899</h3>
+                    <p style="margin-top: 5px;margin-left: 10px;text-decoration: line-through;">Rs 2000</p>
+                    <h6  style="margin-top: 5px;margin-left: 10px; color: green;">61% off</h6>
+                </div>
+                <div class="bt">
+                 <button class="bt1">Delete</button>
+                 <button class="bt2">Share</button>
+                 <button class="bt3">Buy</button>
+                </div>
+            </div>
+            
+          
+           </div>
+             <!-- next -->
+              <div class="Buy col-8 shadow-sm">
+            <div class="Product col-3" >
+            <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/perfume/l/1/x/60-luxury-urban-perfume-french-essence-men-original-imahykkwgfjzyyue.jpeg?q=70" alt="">
+            </div>
+            <div class="card-title">
+                 <h3 style="line-height: 0%;margin-bottom: 10px;">Autograph eau de parfum 100ml for men</h3> <br>
+                 <button class="bt-cound"><span>-</span><span>1</span> <span>+</span></button>
+                 <div class="d-flex" style="gap: 10px; margin-bottom: 20px">
+                    <h3>Rs 899</h3>
+                    <p style="margin-top: 5px;margin-left: 10px;text-decoration: line-through;">Rs 2000</p>
+                    <h6  style="margin-top: 5px;margin-left: 10px; color: green;">61% off</h6>
+                </div>
+                <div class="bt">
+                 <button class="bt1">Delete</button>
+                 <button class="bt2">Share</button>
+                 <button class="bt3">Buy</button>
+                </div>
+            </div>
+            
+          
+           </div>
+          
+             <!-- next -->
+              <div class="Buy col-8 shadow-sm">
+            <div class="Product col-3" >
+            <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/perfume/u/l/v/100-premium-long-lasting-perfume-eau-de-parfum-wild-stone-men-original-imahcshsfryra7wv.jpeg?q=70" alt="">
+            </div>
+            <div class="card-title">
+                 <h3 style="line-height: 0%;margin-bottom: 10px;">Autograph eau de parfum 100ml for men</h3> <br>
+                 <button class="bt-cound"><span>-</span><span>1</span> <span>+</span></button>
+                 <div class="d-flex" style="gap: 10px; margin-bottom: 20px">
+                    <h3>Rs 899</h3>
+                    <p style="margin-top: 5px;margin-left: 10px;text-decoration: line-through;">Rs 2000</p>
+                    <h6  style="margin-top: 5px;margin-left: 10px; color: green;">61% off</h6>
+                </div>
+                <div class="bt">
+                 <button class="bt1">Delete</button>
+                 <button class="bt2">Share</button>
+                 <button class="bt3">Buy</button>
+                </div>
+            </div>
+           </div>
+           <!-- footer -->
+               <footer class="footer-bg text-white pt-5">
+        <div class="container ">
+            <div class="row pb-4">
+                
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h2 class="footer-logo">Fragranzia</h2>
+                </div>
+
+                <div class="col-lg-2 col-md-6 mb-4" >
+                    <h5>Pages</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Products</a></li>
+                        <li><a href="#">Gifting</a></li>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Profile</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Privacy policy</a></li>
+                        <li><a href="#">Terms and <br> conditions</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Customer <br> service</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <i class="bi bi-envelope me-2"></i> ftrafragrature@gmail.com
+                        </li>
+                        <li class="mb-3">
+                            <i class="bi bi-telephone me-2"></i> +91 9876543210
+                        </li>
+                    </ul>
+                    
+                    <h5>Social Media</h5>
+                    <div class="footer-social-icons">
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" aria-label="Twitter X"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom py-3">
+            <div class="container">
+                <div class="mb-2">
+                    <a href="#" class="mx-2">Web Accessibility</a> |
+                    <a href="#" class="mx-2">Terms of Use</a> |
+                    <a href="#" class="mx-2">Privacy Statement</a> |
+                    <a href="#" class="mx-2">Contact Us</a>
+                </div>
+                         <p style="margin-left: 76%;position: absolute;top: 212%;right: 50px;">&copy; 2024 Fragranzia Company. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+           
+    
+</body>
+</html>
